@@ -1,0 +1,40 @@
+API Maker® Enterprise Edition — Proprietary License
+
+Copyright (c) 2026 SAVA Info Systems Private Limited. All rights reserved.
+
+1. Ownership. This repository and everything published from it (the server, its tools, the admin panel, the client
+   libraries, their source code, object code and documentation : the "Software") are the property of SAVA Info Systems
+   Private Limited ("SAVA") and are protected by copyright and other intellectual property laws. The Software is
+   licensed, not sold. It is closed source and confidential.
+
+2. License. SAVA grants you a non-exclusive, non-transferable right to install and use the Software, under the API
+   Maker Terms and Conditions (https://apimaker.dev/terms) and with a valid license key of API Maker where the Software
+   asks for one. Any other right needs a written agreement with SAVA.
+
+3. Client libraries. The client libraries SAVA publishes to package registries (npm, PyPI, crates.io, NuGet, Maven
+   Central, Packagist, Go modules) may be installed and used in your applications, and distributed as part of those
+   applications, in source, compiled or bundled form. They may not be distributed on their own, or as part of a
+   product which competes with API Maker.
+
+4. Restrictions. Except as this license or a written agreement with SAVA allows, you may not copy, modify, merge,
+   publish, distribute, sublicense, sell, rent, lease or lend the Software ; reverse engineer, decompile or
+   disassemble it, except where applicable law allows it notwithstanding this limitation ; remove or bypass its
+   license checks ; or use it to build a product or service which competes with API Maker.
+
+5. Trademarks. API Maker® is a trademark of SAVA Info Systems Private Limited. This license grants no right to use the
+   trade names, trademarks, service marks or product names of SAVA.
+
+6. Third-party software. The Software includes components of third parties, each under its own license : the crates
+   and the packages named in the lock files of this repository (Cargo.lock, the npm and pnpm lock files), and the
+   copies in its vendor/ folders.
+
+7. No warranty. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT
+   LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT, EXCEPT AS A
+   WRITTEN AGREEMENT WITH SAVA PROVIDES. IN NO EVENT SHALL SAVA BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE
+   USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+8. Termination. This license ends at once if you break any of its terms. You must then stop using the Software and
+   destroy every copy of it you hold.
+
+Questions about licensing : https://apimaker.dev/contact
